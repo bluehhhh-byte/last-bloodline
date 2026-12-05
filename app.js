@@ -62,6 +62,10 @@
     1: `<svg viewBox="0 0 64 64"><rect x="10" y="8" width="18" height="48" rx="1"/><rect x="36" y="8" width="18" height="48" rx="1"/><path d="M14 16h10M14 24h10M14 32h10M40 16h10M40 24h10M40 32h10"/><circle cx="19" cy="44" r="1.5" fill="currentColor" stroke="none"/><circle cx="45" cy="44" r="1.5" fill="currentColor" stroke="none"/></svg>`,
     2: `<svg viewBox="0 0 64 64"><path d="M8 8h48v48H8z"/><path d="M8 24h24v16H16v16M56 24H40v16h8v16" opacity=".8"/><path d="M24 8v8M40 8v8" opacity=".6"/></svg>`,
     3: `<svg viewBox="0 0 64 64"><path d="M20 56V14h24v42"/><path d="M32 56V14" opacity=".5"/><path d="M12 56h40"/><path d="M26 30l-8-8M38 30l8-8M32 28V16" opacity=".7"/></svg>`,
+    4: `<svg viewBox="0 0 64 64"><rect x="8" y="8" width="48" height="48" rx="2"/><path d="M8 24h20M36 24h20M20 24v32M44 40h12" opacity=".6"/><circle cx="26" cy="40" r="3" fill="currentColor" stroke="none"/><circle cx="44" cy="16" r="3" fill="currentColor" stroke="none"/></svg>`,
+    5: `<svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="20"/><path d="M32 34V20M32 34l10 6"/><path d="M26 8h12M32 8v6"/></svg>`,
+    6: `<svg viewBox="0 0 64 64"><rect x="22" y="24" width="20" height="32" rx="3"/><path d="M28 24v-8h10v4h6"/><path d="M50 12l4-2M50 18h5M50 24l4 2" opacity=".7"/></svg>`,
+    7: `<svg viewBox="0 0 64 64"><path d="M20 56V12h24v44"/><path d="M12 56h40"/><path d="M24 16h16v40H24z" fill="currentColor" stroke="none" opacity=".25"/></svg>`,
     cover: `<svg viewBox="0 0 64 64"><rect x="8" y="10" width="48" height="44" rx="2"/><path d="M8 32h48M20 10v44M44 10v44" opacity=".6"/></svg>`,
     end: `<svg viewBox="0 0 64 64"><path d="M20 56V14h24v42"/><path d="M12 56h40"/><path d="M32 22v26" opacity=".6"/></svg>`
   };
