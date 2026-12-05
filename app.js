@@ -39,7 +39,64 @@
   const AFTERWORD_SIGNATURE = '';
 
   // What inspired the story — listed after the afterword. 소설은 해설 영상, 영화는 예고편, 음악은 음원.
-  const INSPIRATIONS = [];
+  const INSPIRATIONS = [
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "Part 2",
+    "year": 2008,
+    "url": "https://music.bugs.co.kr/track/1661822",
+    "note": "이별 뒤 풀린 신발 끈을 묶으려다 주저앉는 노래. 기억은 없는데 끈을 두 번 묶는 버릇만 남은 막내의 1장에 붙였다."
+  },
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "Stay",
+    "year": 2003,
+    "url": "https://music.bugs.co.kr/track/466094",
+    "note": "떠나는 사람에게 조금만 더 곁에 있어 달라고 붙드는 노래. 처치해야 할 마지막 한 명, 소리를 보내지 않기로 하는 2장."
+  },
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "그리고, 남겨진 것들",
+    "year": 2012,
+    "url": "https://music.bugs.co.kr/track/2624813",
+    "note": "떠나보낸 뒤에도 남는 슬픔의 노래. 먼저 지워진 후보들의 붉은 자국과 목소리를 지나치는 3장."
+  },
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "3인칭의 필요성",
+    "year": 2015,
+    "url": "https://music.bugs.co.kr/track/30078923",
+    "note": "혼자 남은 뒤에야 둘의 모습이 밖에서 보이는 노래. 지도 위 점 '07'이 자기라는 걸 알게 되는 4장."
+  },
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "멀어지다",
+    "year": 2008,
+    "url": "https://music.bugs.co.kr/track/1513052",
+    "note": "서로 아프게 하며 멀어지는 두 사람의 노래. 03을 지우라는 마지막 과제 앞에서 둘이 갈라지는 5장."
+  },
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "Ocean of Light",
+    "year": 2013,
+    "url": "https://music.bugs.co.kr/track/3073366",
+    "note": "두려움을 지나 빛의 바다에서 다시 태어나는 노래. 흩어지던 막내의 손이 붉은 빛으로 다시 맺히는 6장."
+  },
+  {
+    "kind": "음악",
+    "by": "넬(NELL)",
+    "title": "그리워하려고 해",
+    "year": 2016,
+    "url": "https://music.bugs.co.kr/track/30474556",
+    "note": "아픈 기억을 지우지 않고 그리워하기로 하는 노래. 소리의 허밍을 품고 흰빛으로 들어가는 7장."
+  }
+];
 
   // Signs and inscriptions quoted in the text → bold
   const SIGN_TEXTS = ['혈족.'];
@@ -383,7 +440,7 @@
   const AFTERWORD_ITEMS = AFTERWORD_PARAS.map((t) => t === '*' ? '<p class="novel-para credits-para credits-break">＊</p>' : `<p class="novel-para credits-para">${escapeHtml(t)}</p>`);
   const SIGNATURE_HTML = (AFTERWORD_SIGNATURE ? `<p class="novel-para credits-para credits-signature">${escapeHtml(AFTERWORD_SIGNATURE)}</p>` : '') + '<div class="credits-top credits-end-bottom"><span class="credits-end-mark">끝</span></div>';
   // One item per entry so a long list can run onto a second page; each entry may carry a one-line note
-  const INSPIRATION_ITEMS = (INSPIRATIONS.length ? ['<p class="credits-ref-head">이 이야기에 영감을 준 것들</p>'] : []).concat(
+  const INSPIRATION_ITEMS = ['<p class="credits-ref-head">이 이야기에 영감을 준 것들</p>'].concat(
     INSPIRATIONS.map((r, i) => `<p class="credits-ref${r.note ? ' has-note' : ''}"><a href="${r.url}" target="_blank" rel="noopener"><span class="ref-no">${i + 1}.</span> <span class="ref-kind">(${r.kind})</span> ${escapeHtml(r.by)}, 〈${escapeHtml(r.title)}〉 ${r.year ? `<span class="ref-year">(${r.year})</span>` : ''}</a>${r.note ? `<span class="credits-ref-note">${escapeHtml(r.note)}</span>` : ''}</p>`));
   const INSPIRATIONS_HTML = '<div class="credits-refs">' + INSPIRATION_ITEMS.join('') + '</div>';
   const creditsItemHtml = (html) => html;
@@ -471,9 +528,9 @@
       html: `${contentHeaderHtml('끝')}<div class="page-body-content credits-page">${pg.html}</div>${contentFooterHtml('')}`
     });
     // Signature is the tail: it never sits alone, the last paragraph moves with it if needed
-    fillPages(measureBody, maxBodyHeight, AFTERWORD_ITEMS, creditsItemHtml, CREDITS_TOP_HTML, SIGNATURE_HTML + creditsBottomHtml(true)).forEach((pg) => pushCredits(pg, 0));
+    fillPages(measureBody, maxBodyHeight, AFTERWORD_ITEMS, creditsItemHtml, CREDITS_TOP_HTML, SIGNATURE_HTML).forEach((pg) => pushCredits(pg, 0));
     // Inspirations always open a fresh page, with the back-to-cover button beneath
-    // (영감 목록 페이지 없음)
+    fillPages(measureBody, maxBodyHeight, INSPIRATION_ITEMS, creditsItemHtml, '', creditsBottomHtml(true)).forEach((pg) => pushCredits(pg, AFTERWORD_ITEMS.length));
     measureBody.classList.remove('credits-page');
     state.pages = pages;
     state.chapterStartPages = chapterStartPages;
