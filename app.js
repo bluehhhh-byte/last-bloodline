@@ -107,9 +107,10 @@
     let html = escapeHtml(text);
     for (const t of SIGN_TEXTS) if (text.includes(t)) html = html.replace(escapeHtml(t), `<strong class="sign">${escapeHtml(t)}</strong>`);
     // 시나리오 혼합체: 장면 머리(S#n.), INSERT/FLASHBACK 줄, '이름 : 대사'
-    const sm = text.match(/^S#(\d+)\./);
+    const sm = text.match(/^(\d+)경\./);
     if (sm) return `<span class="scene-head">${html}</span>` + (SCENE_IMAGES[sm[1]] ? `<img class="scene-img" src="${SCENE_IMAGES[sm[1]]}" alt="" width="1600" height="900" loading="lazy">` : '');
-    const lm = text.match(/^(화면|회상 몽타주|회상|다시 현재)(?: — | (?=\(S#))/);
+    if (/^\(.+\)$/.test(text)) return '<span class="stage-dir">' + html + '</span>';
+    const lm = text.match(/^(기계음|화면|회상 몽타주|회상|다시 현재)(?: — | (?=\(S#))/);
     if (lm) return `<span class="sc-insert"><span class="sc-badge">${lm[1]}</span>${html.slice(escapeHtml(lm[0]).length)}</span>`;
     return html.replace(/^([^:<(]{1,24}?)(?: \(([^)]+)\))? : /, (m, who, tag) => `<span class="who${WHO_CLASS[who.trim()] ? ' who-' + WHO_CLASS[who.trim()] : ''}">${who}</span>` + (tag ? `<span class="who-tag">${tag}</span>` : ''));
   }
@@ -156,7 +157,7 @@
   const SCENE_SEASON = {};
 
   // 장면 이미지: repo의 scenes/01.png … 61.png 를 올리면 자동 연결. 없는 파일은 조용히 건너뜀
-  const SCENE_IMAGE_FILES = {"1":"01","2":"02","3":"03","5":"05","6":"06","7":"07","8":"08","9":"09","10":"10","11":"11","12":"12","13":"13","14":"14","16":"16","17":"17","19":"19","20":"20","21":"21","22":"22","23":"23","24":"24"};
+  const SCENE_IMAGE_FILES = {"2":"02","3":"03","5":"05","6":"06","9":"09","10":"10","13":"13","14":"14","17":"17","20":"20","21":"21","23":"23"};
   const SCENE_IMAGES = {};
   function probeSceneImages() {
     return Promise.all(Object.entries(SCENE_IMAGE_FILES).map(([sc, f]) => {
@@ -171,7 +172,7 @@
     const ch = (window.NOVEL_DATA.chapters || [])[page.chapterId - 1];
     if (!ch) return 0;
     for (let i = Math.min(page.endParaIndex, ch.paragraphs.length - 1); i >= 0; i--) {
-      const m = ch.paragraphs[i].match(/^S#(\d+)\./);
+      const m = ch.paragraphs[i].match(/^(\d+)경\./);
       if (m) return Number(m[1]);
     }
     return 0;
@@ -1189,7 +1190,7 @@
 
   function speakText(text, onDone) {
     cancelSpeechInternal();
-    const chunks = chunkSentences(text.replace(/\*/g, '').replace(/^S#\d+\.\s*/, '').replace(/^[^:]{1,24}? : /, ''));
+    const chunks = chunkSentences(text.replace(/\*/g, '').replace(/^\d+경\.\s*/, '').replace(/^[^:]{1,24}? : /, ''));
     let k = 0;
     const speakNext = () => {
       if (k >= chunks.length) { onDone(); return; }
