@@ -95,6 +95,38 @@
     "year": 2016,
     "url": "https://music.bugs.co.kr/track/30474556",
     "note": "아픈 기억을 지우지 않고 그리워하기로 하는 노래. 소리의 허밍을 품고 흰빛으로 들어가는 7장."
+  },
+  {
+    "kind": "연극",
+    "by": "손턴 와일더",
+    "title": "우리 읍내",
+    "year": 1938,
+    "url": "https://en.wikipedia.org/wiki/Our_Town",
+    "note": "소품 없는 빈 무대에서 무대감독이 장소를 만들고, 죽은 이들이 의자에 앉아 산 사람들을 바라보는 연극. 의자 일곱과 조명만으로 서버실을 세우는 이 극의 무대 문법."
+  },
+  {
+    "kind": "연극",
+    "by": "조던 해리슨",
+    "title": "마조리 프라임",
+    "year": 2014,
+    "url": "https://en.wikipedia.org/wiki/Marjorie_Prime",
+    "note": "죽은 가족을 AI로 되살려, 먹여 준 기억으로 그 사람을 재현하는 연극. 진짜인지 끝내 확인해 주지 않는 조용하고 서늘한 정서."
+  },
+  {
+    "kind": "연극",
+    "by": "제니퍼 헤일리",
+    "title": "더 네더",
+    "year": 2013,
+    "url": "https://en.wikipedia.org/wiki/The_Nether",
+    "note": "가상 세계 속 존재를 사람으로 봐야 하는지 정면으로 묻는 수사극. 시스템이 후보들을 어떻게 다루는가라는 질문."
+  },
+  {
+    "kind": "연극",
+    "by": "카렐 차페크",
+    "title": "R.U.R.",
+    "year": 1920,
+    "url": "https://en.wikipedia.org/wiki/R.U.R.",
+    "note": "로봇이라는 말을 처음 만든 연극. 만들어진 존재가 자기 자리를 묻는 이야기의 원형."
   }
 ];
 
