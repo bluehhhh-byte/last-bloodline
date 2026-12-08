@@ -46,7 +46,7 @@
     "title": "Part 2",
     "year": 2008,
     "url": "https://music.bugs.co.kr/track/1661822",
-    "note": "이별 뒤 풀린 신발 끈을 묶으려다 주저앉는 노래. 기억은 없는데 끈을 두 번 묶는 버릇만 남은 막내의 1장에 붙였다."
+    "note": "이별 뒤 주저앉는 노래. 이름도 없이 깨어나 처음으로 의자를 넘기는 막내의 시작."
   },
   {
     "kind": "음악",
@@ -54,7 +54,7 @@
     "title": "Stay",
     "year": 2003,
     "url": "https://music.bugs.co.kr/track/466094",
-    "note": "떠나는 사람에게 조금만 더 곁에 있어 달라고 붙드는 노래. 처치해야 할 마지막 한 명, 소리를 보내지 않기로 하는 2장."
+    "note": "조금만 더 곁에 있어 달라고 붙드는 노래. 장손의 손에서 소리의 의자를 지키는 장면."
   },
   {
     "kind": "음악",
@@ -62,7 +62,7 @@
     "title": "그리고, 남겨진 것들",
     "year": 2012,
     "url": "https://music.bugs.co.kr/track/2624813",
-    "note": "떠나보낸 뒤에도 남는 슬픔의 노래. 먼저 지워진 후보들의 붉은 자국과 목소리를 지나치는 3장."
+    "note": "떠나보낸 뒤에도 남는 슬픔의 노래. 물로는 지워지지 않는 기판의 붉은 자국."
   },
   {
     "kind": "음악",
@@ -70,7 +70,7 @@
     "title": "3인칭의 필요성",
     "year": 2015,
     "url": "https://music.bugs.co.kr/track/30078923",
-    "note": "혼자 남은 뒤에야 둘의 모습이 밖에서 보이는 노래. 지도 위 점 '07'이 자기라는 걸 알게 되는 4장."
+    "note": "밖에서 봐야 보이는 둘의 모습에 관한 노래. 쉬는 시간마다 둘 곁에 앉아 있던 노인."
   },
   {
     "kind": "음악",
@@ -78,7 +78,7 @@
     "title": "멀어지다",
     "year": 2008,
     "url": "https://music.bugs.co.kr/track/1513052",
-    "note": "서로 아프게 하며 멀어지는 두 사람의 노래. 03을 지우라는 마지막 과제 앞에서 둘이 갈라지는 5장."
+    "note": "서로 아프게 하며 멀어지는 두 사람의 노래. 최종관문 앞에서 갈라지는 막내와 소리."
   },
   {
     "kind": "음악",
@@ -86,7 +86,7 @@
     "title": "Ocean of Light",
     "year": 2013,
     "url": "https://music.bugs.co.kr/track/3073366",
-    "note": "두려움을 지나 빛의 바다에서 다시 태어나는 노래. 흩어지던 막내의 손이 붉은 빛으로 다시 맺히는 6장."
+    "note": "두려움을 지나 빛 속에서 다시 맺히는 노래. 붉은 빛을 받고 다시 넓어지는 막내의 원."
   },
   {
     "kind": "음악",
@@ -94,7 +94,7 @@
     "title": "그리워하려고 해",
     "year": 2016,
     "url": "https://music.bugs.co.kr/track/30474556",
-    "note": "아픈 기억을 지우지 않고 그리워하기로 하는 노래. 소리의 허밍을 품고 흰빛으로 들어가는 7장."
+    "note": "아픈 기억을 지우지 않고 그리워하기로 하는 노래. 소리의 허밍을 품고 흰빛으로 들어가는 끝."
   },
   {
     "kind": "연극",
@@ -405,7 +405,7 @@
             ${coverStarsSvg()}
           </svg>
           <div class="cover-frame-line" aria-hidden="true"></div>
-          <span class="cover-genre">단편 시나리오</span>
+          <span class="cover-genre">단편 희곡</span>
           <div class="cover-content">
             <div class="cover-head">
               <span class="cover-rule"></span>
