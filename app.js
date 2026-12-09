@@ -189,11 +189,11 @@
   const SCENE_SEASON = {};
 
   // 장면 이미지: repo의 scenes/01.png … 61.png 를 올리면 자동 연결. 없는 파일은 조용히 건너뜀
-  const SCENE_IMAGE_FILES = {"2":"02","3":"03","5":"05","6":"06","9":"09","10":"10","13":"13","14":"14","17":"17","20":"20","21":"21","23":"23"};
+  const SCENE_IMAGE_FILES = {"1":"01","2":"02","3":"03","4":"04","5":"05","6":"06","7":"07","8":"08","9":"09","10":"10","11":"11","12":"12","13":"13","14":"14","15":"15"};
   const SCENE_IMAGES = {};
   function probeSceneImages() {
     return Promise.all(Object.entries(SCENE_IMAGE_FILES).map(([sc, f]) => {
-      const src = `scenes/${f}.png`;
+      const src = `scenes/${f}.jpg`;
       return fetch(src, { method: 'HEAD', cache: 'no-cache' }).then((r) => { if (r.ok) SCENE_IMAGES[sc] = src; }).catch(() => {});
     }));
   }
