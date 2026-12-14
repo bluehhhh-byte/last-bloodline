@@ -1,5 +1,5 @@
 /**
- * 『마지막 혈족』 — Reader Engine v3 · Orb & Constellation Edition
+ * 『콜드 리더』 — Reader Engine v3 · Orb & Constellation Edition
  *
  * Page model: state.pages = [cover, (chapter, content...)×8, credits]
  *   type: 'cover' | 'chapter' | 'content' | 'credits'
@@ -33,7 +33,7 @@
 
   const DECK_AUTOHIDE_MS = 5200;
 
-  // Ending credits — 《마지막 혈족》은 에필로그가 없다. 끝 페이지만.
+  // Ending credits — 《콜드 리더》은 에필로그가 없다. 끝 페이지만.
   const CREDITS_CHAPTER_ID = 99;
   const AFTERWORD_PARAS = [];
   const AFTERWORD_SIGNATURE = '';
@@ -409,8 +409,8 @@
           <div class="cover-content">
             <div class="cover-head">
               <span class="cover-rule"></span>
-              <h1 class="cover-title">마지막 혈족</h1>
-              <span class="cover-subtitle">THE LAST BLOODLINE</span>
+              <h1 class="cover-title">콜드 리더</h1>
+              <span class="cover-subtitle">Cold Reader</span>
             </div>
             <svg class="cover-pond-svg cover-scene-svg" viewBox="80 46 240 104" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
               <defs>
@@ -468,12 +468,12 @@
   const CREDITS_TOP_HTML = `
       <div class="credits-top">
                 <div class="credits-star-wrap"><span class="credits-star"></span></div>
-        <span class="chapter-kicker">마지막 혈족</span>
+        <span class="chapter-kicker">콜드 리더</span>
         <h2 class="credits-title">입성</h2>
       </div>`;
   const creditsBottomHtml = (withButton) => `
       <div class="credits-bottom">
-        <span class="credits-sign">마지막 혈족 · 2026. 12. 5. (초고)</span>
+        <span class="credits-sign">콜드 리더 · 2026. 12. 5. (초고)</span>
         ${withButton ? '<button type="button" class="btn-open-book btn-back-cover" data-action="back-to-cover">처음으로 돌아가기</button>' : ''}
         <a class="btn-open-book btn-back-cover btn-to-library" href="${escapeHtml(libraryHref())}" data-action="back-to-library">서재로 돌아가기</a>
       </div>`;
@@ -496,7 +496,7 @@
     });
   }
 
-  const contentHeaderHtml = (title) => `<div class="page-header-strip"><span class="rh-left">마지막 혈족</span><span class="rh-right">${escapeHtml(title)}</span></div>`;
+  const contentHeaderHtml = (title) => `<div class="page-header-strip"><span class="rh-left">콜드 리더</span><span class="rh-right">${escapeHtml(title)}</span></div>`;
   const contentFooterHtml = (pageNo) => `<div class="page-footer-strip"><span>${pageNo}</span></div>`;
 
   // Fill pages with as many paragraphs as fit. headHtml opens the first page; tailHtml must fit on the last
@@ -1006,7 +1006,7 @@
   function renderTocList() {
     const novel = window.NOVEL_DATA;
     if (!novel) return;
-    const items = [tocItemHtml({ chapterId: 0, motif: CHAPTER_MOTIFS.cover, num: 'COVER', title: '표지 — 마지막 혈족', right: '표지' })];
+    const items = [tocItemHtml({ chapterId: 0, motif: CHAPTER_MOTIFS.cover, num: 'COVER', title: '표지 — 콜드 리더', right: '표지' })];
     novel.chapters.forEach((chap) => {
       const firstContent = state.pages[(state.chapterStartPages[chap.id] || 0) + 1];
       items.push(tocItemHtml({
