@@ -69,7 +69,7 @@
     "by": "넬(NELL)",
     "title": "기억을 걷는 시간",
     "year": 2008,
-    "url": "https://music.bugs.co.kr/search/integrated?q=%EB%84%AC%20%EA%B8%B0%EC%96%B5%EC%9D%84%20%EA%B1%B7%EB%8A%94%20%EC%8B%9C%EA%B0%84",
+    "url": "https://music.bugs.co.kr/track/1513051",
     "note": "지난 기억 속을 혼자 걷는 노래. 막내에게 새어 나오는 남의 기억, 그리고 눈을 감은 채 손과 숨으로 서로를 확인하는 밤."
   },
   {
@@ -85,7 +85,7 @@
     "by": "넬(NELL)",
     "title": "희망고문",
     "year": 2016,
-    "url": "https://music.bugs.co.kr/search/integrated?q=%EB%84%AC%20%ED%9D%AC%EB%A7%9D%EA%B3%A0%EB%AC%B8",
+    "url": "https://music.bugs.co.kr/track/30361850",
     "note": "놓지 못하게 하는 희망이 곧 고문이 되는 노래. 쉬는 시간의 다정함이 모두 기록이었음을 알게 되는 막내."
   },
   {
