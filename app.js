@@ -131,7 +131,7 @@
 ];
 
   // Signs and inscriptions quoted in the text → bold
-  const SIGN_TEXTS = ['혈족.'];
+  const SIGN_TEXTS = ['07. 동기.'];
   // 주요 인물은 이름 색을 달리한다 (나머지 등장인물은 기본색)
   const WHO_CLASS = {};
   function paraHtml(text) {
